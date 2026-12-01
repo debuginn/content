@@ -16,6 +16,10 @@ date: 2021-08-13T08:00:00+08:00
 https://blog.debuginn.com/index.xml
 ```
 
+各平台订阅人数：
+
+[![Folo 订阅人数](https://badge.folo.is/feed/41458948890269701?color=FF5C00&labelColor=black&style=flat-square)](https://app.folo.is/share/feeds/41458948890269701) [![Feedly 订阅人数](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcloud.feedly.com%2Fv3%2Ffeeds%2Ffeed%252Fhttps%253A%252F%252Fblog.debuginn.com%252Findex.xml&label=Feedly&query=%24.subscribers&logo=feedly&style=flat-square)](https://feedly.com/i/subscription/feed%2Fhttps%3A%2F%2Fblog.debuginn.com%2Findex.xml) [![NewsBlur 订阅人数](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.newsblur.com%2Frss_feeds%2Ffeed%2F9213061&label=NewsBlur&query=%24.num_subscribers&color=4B7737&style=flat-square)](https://www.newsblur.com/site/9213061/debug-news)
+
 ## 公众号订阅
 
 ![wechat](https://static.debuginn.com/202302202248422.png)
