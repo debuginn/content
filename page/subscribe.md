@@ -16,9 +16,11 @@ date: 2021-08-13T08:00:00+08:00
 https://blog.debuginn.com/index.xml
 ```
 
-各平台订阅人数：
-
-[![Folo 订阅人数](https://badge.folo.is/feed/41458948890269701?color=FF5C00&labelColor=black&style=flat-square)](https://app.folo.is/share/feeds/41458948890269701) [![Feedly 订阅人数](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcloud.feedly.com%2Fv3%2Ffeeds%2Ffeed%252Fhttps%253A%252F%252Fblog.debuginn.com%252Findex.xml&label=Feedly&query=%24.subscribers&logo=feedly&style=flat-square)](https://feedly.com/i/subscription/feed%2Fhttps%3A%2F%2Fblog.debuginn.com%2Findex.xml) [![NewsBlur 订阅人数](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.newsblur.com%2Frss_feeds%2Ffeed%2F9213061&label=NewsBlur&query=%24.num_subscribers&color=4B7737&style=flat-square)](https://www.newsblur.com/site/9213061/debug-news)
+<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:1em 0">
+  <a href="https://app.folo.is/share/feeds/41458948890269701" aria-label="在 Folo 关注 Debug 客栈" style="display:inline-flex"><img src="https://badge.folo.is/feed/41458948890269701?color=FF5C00&amp;labelColor=black&amp;style=flat-square" alt="Folo 订阅人数" style="display:block;width:auto;height:24px;margin:0;border-radius:6px"></a>
+  <a href="https://feedly.com/i/subscription/feed/https%3A%2F%2Fblog.debuginn.com%2Findex.xml" aria-label="在 Feedly 关注 Debug 客栈" style="display:inline-flex"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcloud.feedly.com%2Fv3%2Ffeeds%2Ffeed%252Fhttps%253A%252F%252Fblog.debuginn.com%252Findex.xml&amp;label=Feedly&amp;query=%24.subscribers&amp;logo=feedly&amp;style=flat-square" alt="Feedly 订阅人数" style="display:block;width:auto;height:24px;margin:0;border-radius:6px"></a>
+  <a href="https://www.newsblur.com/?url=https%3A%2F%2Fblog.debuginn.com%2Findex.xml" aria-label="在 NewsBlur 关注 Debug 客栈" style="display:inline-flex"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.newsblur.com%2Frss_feeds%2Ffeed%2F9213061&amp;label=NewsBlur&amp;query=%24.num_subscribers&amp;color=4B7737&amp;style=flat-square" alt="NewsBlur 订阅人数" style="display:block;width:auto;height:24px;margin:0;border-radius:6px"></a>
+</div>
 
 ## 公众号订阅
 
