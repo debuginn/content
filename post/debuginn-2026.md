@@ -24,7 +24,7 @@ image: "https://webp.debuginn.com/20261231MNrZwj.png"
 
 其中，付出最多的就是我的老婆。无数次的起夜、生产的焦虑、产后的抑郁以及身体的创伤，她都以一个母亲的身份默默承受了下来。而作为父亲却无法感同身受，只能默默地陪伴、支持、理解与关心。感谢我的老婆对我的包容与理解。
 
-![生活](https://webp.debuginn.com/20261231B3wOWj.png)
+![生活 AI 生成](https://webp.debuginn.com/20261231B3wOWj.png)
 
 ## 工作
 
