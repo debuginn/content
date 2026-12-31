@@ -36,7 +36,7 @@ image: "https://webp.debuginn.com/20261231MNrZwj.png"
 
 设想一下 2027 年的工作，更多的还是让 AI 尽可能多地承担人要做的事，制定更多规范与工作流，用 AI 来审核部分工作，或在一定的安全范围内审核全部工作。若下半年 AGI 到来，至少计算机相关的技术与领域的工作，几年内就会被替代甚至接管。
 
-![XiaoMi](https://static.debuginn.com/20261231irArNS.jpg)
+![XiaoMi](https://webp.debuginn.com/20261231JzZNlv.jpg)
 
 ## 小项目
 
