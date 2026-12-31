@@ -56,8 +56,8 @@ image: "https://webp.debuginn.com/20261231MNrZwj.png"
 
 你若喜欢我们设计的软件，欢迎去下载使用，目前仅支持 Apple 设备（iOS、iPadOS、Mac），仅在 App Store 上架：
 
-- 大陆地区搜索 “知盈”：[App Store 中国大陆](https://apps.apple.com/cn/app/%E7%9F%A5%E7%9B%88/id6759790991)
-- 其他地区搜索 “iAssets”：[App Store 美国区](https://apps.apple.com/us/app/%E7%9F%A5%E7%9B%88/id6759790991)
+- 大陆地区搜索 “知盈”：[https://apps.apple.com/cn/app/%E7%9F%A5%E7%9B%88/id6759790991](https://apps.apple.com/cn/app/%E7%9F%A5%E7%9B%88/id6759790991)
+- 其他地区搜索 “iAssets”：[https://apps.apple.com/us/app/%E7%9F%A5%E7%9B%88/id6759790991](https://apps.apple.com/us/app/%E7%9F%A5%E7%9B%88/id6759790991)
 
 ### 飞湾计划
 
@@ -65,7 +65,7 @@ image: "https://webp.debuginn.com/20261231MNrZwj.png"
 
 你可以把它理解为：一份会算账、会列机构、会提醒流程的大湾区开户地图。
 
-项目地址：[飞湾计划](https://flybay.debuginn.com)
+项目地址：[https://flybay.debuginn.com](https://flybay.debuginn.com)
 
 ![飞湾计划](https://webp.debuginn.com/20261230fKvzR5.jpg)
 
@@ -77,7 +77,7 @@ image: "https://webp.debuginn.com/20261231MNrZwj.png"
 
 多元派首页有句话，也是我挺喜欢的一句：**世界很大，选择可以更多元。** 多元不一定是多开几个账户，而是先弄清楚有哪些选项，再决定哪个适合自己的生活。
 
-项目地址：[多元派](https://plural.debuginn.com)
+项目地址：[https://plural.debuginn.com](https://plural.debuginn.com)
 
 ![多元派](https://webp.debuginn.com/20261230CQggom.jpg)
 
@@ -125,9 +125,9 @@ image: "https://webp.debuginn.com/20261231MNrZwj.png"
 
 ![DebugInn](https://webp.debuginn.com/20261231bHyhVG.jpg)
 
-> 示例网址：[Debuginn 个人主页](https://debuginn.com)
+> 示例网址：[https://debuginn.com](https://debuginn.com)
 >
-> 仓库地址：[hugo-theme-debuginn](https://github.com/debuginn/hugo-theme-debuginn)
+> 仓库地址：[https://github.com/debuginn/hugo-theme-debuginn](https://github.com/debuginn/hugo-theme-debuginn)
 
 ### 知盈 iAssets 网站主题
 
@@ -135,11 +135,11 @@ Pebble 是一款面向 App 和独立产品的 Hugo 主题，把功能展示、�
 
 ![Pebble](https://webp.debuginn.com/20261231kjtrA2.jpg)
 
-> 知盈官网：[知盈 iAssets](https://iassets.debuginn.com)
+> 知盈官网：[https://iassets.debuginn.com](https://iassets.debuginn.com)
 >
-> 主题示例：[Pebble 演示站](https://pebble.debuginn.com)
+> 主题示例：[https://pebble.debuginn.com](https://pebble.debuginn.com)
 >
-> 项目地址：[hugo-theme-pebble](https://github.com/debuginn/hugo-theme-pebble)
+> 项目地址：[https://github.com/debuginn/hugo-theme-pebble](https://github.com/debuginn/hugo-theme-pebble)
 
 ### Agent Skills 分享展示主题
 
@@ -147,9 +147,9 @@ Skills 是一款用于搭建 AI 技能与工具门户的 Hugo 主题。它用终
 
 ![Skills](https://webp.debuginn.com/202612315Gj68k.jpg)
 
-> 主题示例：[Skills 演示站](https://skills.debuginn.com)
+> 主题示例：[https://skills.debuginn.com](https://skills.debuginn.com)
 >
-> 项目地址：[hugo-theme-skills](https://github.com/debuginn/hugo-theme-skills)
+> 项目地址：[https://github.com/debuginn/hugo-theme-skills](https://github.com/debuginn/hugo-theme-skills)
 
 你若喜欢这三款 Hugo 主题，直接使用即可，完全开源免费，支持基于 AI 工具二开。
 
@@ -159,7 +159,7 @@ Skills 是一款用于搭建 AI 技能与工具门户的 Hugo 主题。它用终
 
 ![Hogwarts](https://webp.debuginn.com/202612311gWrFo.jpg)
 
-历年摄影展：[摄影展](https://photo.debuginn.com)
+历年摄影展：[https://photo.debuginn.com](https://photo.debuginn.com)
 
 
 
