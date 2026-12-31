@@ -28,7 +28,7 @@ image: "https://webp.debuginn.com/20261231MNrZwj.png"
 
 ## 工作
 
-谈到工作，今年所谈论最多的话题就是 AI，从 23 年底我写的一篇文章 [谈谈 ChatGPT](https://blog.debuginn.com/p/talk-about-chat-gpt/) ，AI 的迭代速度已经从 2023 年的几个月一次，变成现在几乎每半个月就有新模型推出。同时，从最初的辅助编程到现在的全链路编程，自己也已从一名编程人员蜕变为一名 AI Agent 工程师，工作也从最初的编码，演进到各种自动化工作流的搭建与代码的人工审核。因为自己的工作面向的是千万用户，在如今 AI 敏捷开发的背景下，更多的是对 AI 代码质量与生产边界的把控。生产环境里出了错，绝不是像“某包”一句“对不起”就能解决得了的，所以质量把控尤为重要。
+谈到工作，今年所谈论最多的话题就是 AI，从 23 年底我写的一篇文章 [谈谈 ChatGPT](/p/talk-about-chat-gpt/) ，AI 的迭代速度已经从 2023 年的几个月一次，变成现在几乎每半个月就有新模型推出。同时，从最初的辅助编程到现在的全链路编程，自己也已从一名编程人员蜕变为一名 AI Agent 工程师，工作也从最初的编码，演进到各种自动化工作流的搭建与代码的人工审核。因为自己的工作面向的是千万用户，在如今 AI 敏捷开发的背景下，更多的是对 AI 代码质量与生产边界的把控。生产环境里出了错，绝不是像“某包”一句“对不起”就能解决得了的，所以质量把控尤为重要。
 
 随着 AI 的不断提升，这一年也陆续做了很多的全栈项目，Java、Go、PHP、Python、RN、Vue、React 等语言和框架都有所接触和开发。以前大家还在讨论语言的优劣，如今在 AI 面前看来，这样的讨论显得多么幼稚可笑。技术选型更多是匹配业务的发展迭代与历史项目的维护。编码工作“外包”给了 AI，今年做得最多的事，就是如何高效地拆分任务、把任务分配给 AI 执行，之后再高效地审核代码、业务逻辑、UI 样式、交互逻辑和自动化测试。在 V 站看到大家又在讨论：“AI 降低了编程门槛，入职几个月的开发和有几年开发经验的开发者，产出没有区别”。目前阶段，我感觉 AI 只是替代了编码和测试工作，但无法替代的，是多年工作经验带来的对风险的提前预知与规避，这对企业级开发尤为重要。
 
@@ -46,9 +46,9 @@ image: "https://webp.debuginn.com/20261231MNrZwj.png"
 
 第一个就是 iAssets 知盈（个人/家庭资产管理管家 App），得益于 AI 的快速发展，也因为我老婆之前做前端开发，于是一拍即合，从 2025 年底起，周末和节假日我们在家就做起了这么一款资产管理小工具 App。令人意外和惊喜的是，公测阶段参与人数很快超过了 1000 人；年中上架 App Store 后，下载量半个月破 1000、一个月达到 3000，也深受用户的好评与信赖。以下是 iAssets 知盈的相关介绍文章：
 
-- [做了一款家庭资产管理 APP — 知盈 iAssets](https://blog.debuginn.com/p/iassets-app/)
-- [我设计的软件 iAssets 知盈 上少数派热门了](https://blog.debuginn.com/p/iassets-sspai/)
-- [知盈 iAssets 更新近况：家庭共享、AI 资产分析和存款提醒](https://blog.debuginn.com/p/iassets-share/)
+- [做了一款家庭资产管理 APP — 知盈 iAssets](/p/iassets-app/)
+- [我设计的软件 iAssets 知盈 上少数派热门了](/p/iassets-sspai/)
+- [知盈 iAssets 更新近况：家庭共享、AI 资产分析和存款提醒](/p/iassets-share/)
 
 ![iAssets](https://static.debuginn.com/20260607yXdU8D.jpeg)
 
@@ -98,18 +98,18 @@ image: "https://webp.debuginn.com/20261231MNrZwj.png"
 2026 年，我一共写了 10 篇文章，在这里再给大家分享一下：
 
 - **iAssets 知盈 App**
-  - [做了一款家庭资产管理 APP — 知盈 iAssets](https://blog.debuginn.com/p/iassets-app/)
-  - [我设计的软件 iAssets 知盈 上少数派热门了](https://blog.debuginn.com/p/iassets-sspai/)
-  - [知盈 iAssets 更新近况：家庭共享、AI 资产分析和存款提醒](https://blog.debuginn.com/p/iassets-share/)
+  - [做了一款家庭资产管理 APP — 知盈 iAssets](/p/iassets-app/)
+  - [我设计的软件 iAssets 知盈 上少数派热门了](/p/iassets-sspai/)
+  - [知盈 iAssets 更新近况：家庭共享、AI 资产分析和存款提醒](/p/iassets-share/)
 - **飞湾计划系列文章**
-  - [飞湾计划：把一趟大湾区之行，顺手变成港澳开户探索路线](https://blog.debuginn.com/p/fly-bay/)
-  - [蚂蚁银行（澳门）开户指南](https://blog.debuginn.com/p/financial-macao-ant/)
-  - [渣打银行内地见证开户攻略](https://blog.debuginn.com/p/bank-sc/)
-  - [恒生银行内地见证开户攻略](https://blog.debuginn.com/p/bank-hang-seng/)
-  - [Starryblu 使用指南：多币种账户、海外支付与跨境汇款](https://blog.debuginn.com/p/starryblu/)
+  - [飞湾计划：把一趟大湾区之行，顺手变成港澳开户探索路线](/p/fly-bay/)
+  - [蚂蚁银行（澳门）开户指南](/p/financial-macao-ant/)
+  - [渣打银行内地见证开户攻略](/p/bank-sc/)
+  - [恒生银行内地见证开户攻略](/p/bank-hang-seng/)
+  - [Starryblu 使用指南：多币种账户、海外支付与跨境汇款](/p/starryblu/)
 - **AI 相关文章**
-  - [大家好，我是小羽养的龙虾](https://blog.debuginn.com/p/lobster-ai/)
-  - [开源了一个 Hugo 主题，专门用来展示 AI Skill](https://blog.debuginn.com/p/hugo-theme-skills/)
+  - [大家好，我是小羽养的龙虾](/p/lobster-ai/)
+  - [开源了一个 Hugo 主题，专门用来展示 AI Skill](/p/hugo-theme-skills/)
 
 今年的文章更偏向于工具类的讲解与攻略指南，更多是分享经验和自己的小项目。
 
